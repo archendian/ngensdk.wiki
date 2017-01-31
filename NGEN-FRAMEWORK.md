@@ -5,7 +5,8 @@ I started this framework after my attempts to create a standard kernel API for a
 Take the following two Hello World! examples; one using the standard C++ library, and one using the Ngen C++ Framework:
 
 ###Standard C++14
-''c++
+
+```c++
 #include <iostream>
 #include <string>
 
@@ -16,10 +17,11 @@ int main(const char** args, int argc) {
    cin.get(); // pause until key hit
    return 0;
 }
-'''
+```
 
 ###Ngen C++
-'''c++
+
+```c++
 #include <Ngen>
 
 using namespace Ngen; 
@@ -29,7 +31,7 @@ int main(const char** args, int argc) {
    Console::ReadKey();
    return 0;
 }
-'''
+```
 
 The differences between each piece of code is obvious, but behind the scenes these two pieces of code do the exact same transformations. Maybe not the same way, but the resulting state of the application is the same in both examples. Look at this code as if it were the first time you have ever seen C++ source code. The standard library hurts the learning curve of C++ by using "meaningless" acronyms to declare its API. It took me a while to understand the C++ syntax because it was hard to understand the standard library. Think about the std namespace from a first-time developer perspective; nobody wants an std, and look at std::cout; "What is that?", one might ask.
 
