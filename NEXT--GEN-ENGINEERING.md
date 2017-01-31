@@ -1,4 +1,4 @@
-![banner](https://github.com/zackeryfix/ngen/blob/master/design/content/ngen_banner.png)
+![banner](https://github.com/archendian/ngensdk/blob/master/media/ngen_banner_small.png)
 ## Next-generation Software Development Kit
 
 The NGEN SDK is an amazing development effort that will provide a powerful suite of libraries and tools designed around a high-level API to provide developers a dynamic interface to the C++ programming language. The entire suite will unfold from many milestones stretched across three primary phases of development:
